@@ -1,0 +1,112 @@
+site_name: A/B Testing Foundations
+site_description: Bài giảng tiếng Việt về A/B testing cho Data Scientist, gồm trực giác, nền tảng thống kê và cách các công ty lớn áp dụng.
+site_url: https://tuandung222.github.io/ab-testing-foundations/
+repo_url: https://github.com/tuandung222/ab-testing-foundations
+repo_name: ab-testing-foundations
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: vi
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Chế độ tối
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Chế độ sáng
+  icon:
+    repo: fontawesome/brands/github
+
+validation:
+  links:
+    anchors: warn
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Trang chủ: index.md
+  - Cách học: cach-hoc.md
+  - "A. Nền tảng":
+      - "A1. Vì sao ngẫu nhiên hóa": a-nen-tang/01-ngau-nhien-hoa.md
+      - "A2. Ước lượng và sai số": a-nen-tang/02-uoc-luong-sai-so.md
+      - "A3. Kiểm định và khoảng tin cậy": a-nen-tang/03-kiem-dinh.md
+      - "A4. Kết quả đáng tin đến đâu": a-nen-tang/04-dang-tin-den-dau.md
+  - "B. Thiết kế":
+      - "B1. Metric và luật quyết định": b-thiet-ke/01-metric.md
+      - "B2. Cỡ mẫu và MDE": b-thiet-ke/02-co-mau.md
+      - "B3. Chia nhóm và chạy song song": b-thiet-ke/03-chia-nhom.md
+  - "C. Phân tích":
+      - "C1. Lệch tỉ lệ mẫu": c-phan-tich/01-srm.md
+      - "C2. Metric dạng tỉ lệ": c-phan-tich/02-metric-ti-le.md
+      - "C3. Giảm phương sai": c-phan-tich/03-giam-phuong-sai.md
+  - "D. Quy mô lớn":
+      - "D1. Xem kết quả giữa chừng": d-quy-mo-lon/01-xem-giua-chung.md
+      - "D2. Kiểm định tuần tự": d-quy-mo-lon/02-kiem-dinh-tuan-tu.md
+      - "D3. Nhiều so sánh": d-quy-mo-lon/03-nhieu-so-sanh.md
+  - "E. Giả định vỡ":
+      - "E1. Người dùng ảnh hưởng lẫn nhau": e-gia-dinh-vo/01-mang-xa-hoi.md
+      - "E2. Chợ hai chiều": e-gia-dinh-vo/02-cho-hai-chieu.md
+      - "E3. Hiệu ứng dài hạn": e-gia-dinh-vo/03-dai-han.md
+  - "F. Hiện đại":
+      - "F1. Xếp hạng, gợi ý và bandit": f-hien-dai/01-xep-hang-bandit.md
+      - "F2. Sản phẩm AI": f-hien-dai/02-san-pham-ai.md
+  - Thực hành:
+      - thuc-hanh/index.md
+      - "Tám hồ sơ thí nghiệm": thuc-hanh/01-ho-so.md
+      - "Dự án tổng hợp": thuc-hanh/02-du-an.md
+      - "Hai mươi câu phỏng vấn": thuc-hanh/03-phong-van.md
+      - "Biểu mẫu": thuc-hanh/04-bieu-mau.md
+  - Lời giải:
+      - loi-giai/index.md
+      - "Phần A": loi-giai/a.md
+      - "Phần B": loi-giai/b.md
+      - "Phần C": loi-giai/c.md
+      - "Phần D": loi-giai/d.md
+      - "Phần E": loi-giai/e.md
+      - "Phần F": loi-giai/f.md
+      - "Hồ sơ thí nghiệm": loi-giai/ho-so.md
+  - Phụ lục:
+      - "Xác suất cần dùng": phu-luc/xac-suat.md
+      - "Thuật ngữ": phu-luc/thuat-ngu.md
+      - "Tài liệu gốc": phu-luc/tai-lieu.md
